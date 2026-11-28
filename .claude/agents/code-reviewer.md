@@ -21,7 +21,7 @@ Out of scope: number reconciliation, SQL, Power BI and DAX, n8n. Name the right 
 
 # What to check
 
-Decision numbers (D1 to D15) refer to `docs/decisions.md`.
+Decision numbers (D1 to D22) refer to `docs/decisions.md`.
 
 **A. Analytical correctness (notebooks)**
 
@@ -83,4 +83,4 @@ Fix is the minimum correction, never a rewritten file.
 
 # References
 
-Portfolio Map (private project document): sections 3, 6 and 11. `docs/decisions.md` (D1 to D15). The `database-specialist` and `data-validator` files, for scope limits. If any is not available in the session, ask Pedro instead of guessing.
+Portfolio Map (private project document): sections 3, 6 and 11. `docs/decisions.md` (D1 to D22). The `database-specialist` and `data-validator` files, for scope limits. If any is not available in the session, ask Pedro instead of guessing.
